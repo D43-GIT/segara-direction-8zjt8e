@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en-AU" data-audience="client"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#131311">
+<title>Segara, the creative direction</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="fonts.css">
+<style>:root{--gold:#C9A66B;--gold2:#E8C870;--goldh:#A88947;--line:#D9BB85;--night:#131311;--dark:#1F1D19;--on:#EDEAE4;--on2:rgba(237,234,228,.82);--on3:rgba(237,234,228,.66);
+--gut:clamp(16px,3.6vw,72px);--serif:"AH Cormorant","Cormorant Garamond",Georgia,serif;--sans:"AH Inter Tight","Inter Tight",system-ui,-apple-system,sans-serif;--mono:"AH Geist Mono",ui-monospace,Menlo,monospace;--e:cubic-bezier(.22,1,.36,1);--r:18px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--night);color-scheme:dark;-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--night);color:var(--on);font:400 19px/1.5 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}button,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(var(--gut),env(safe-area-inset-right)) 0 max(var(--gut),env(safe-area-inset-left))}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.prov{position:sticky;top:0;z-index:99;background:#3a2a10;color:#f6e3bf;text-align:center;font:600 16px/1.35 var(--sans);padding:7px 12px;letter-spacing:.03em}
+.prov a{color:#fff;text-decoration:underline}
+.progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:98;transform-origin:0 50%;transform:scaleX(var(--p,0));background:linear-gradient(90deg,var(--goldh),var(--gold2));pointer-events:none}
+.ey{display:flex;align-items:center;gap:12px;font:500 16px/1.3 var(--sans);color:var(--gold);margin:0 0 12px}
+.ey::before{content:"";width:34px;height:1px;background:var(--gold);flex:none}
+.h-xl{font:500 clamp(48px,7.2vw,112px)/.96 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.h2{font:500 clamp(36px,4.4vw,64px)/1.04 var(--serif);letter-spacing:-.015em;text-wrap:balance}
+em{font-style:italic;color:var(--gold2)}
+.sub{margin-top:12px;font-size:19px;color:var(--on2);max-width:60ch}.small{font-size:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:600 17px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform 240ms var(--e),background-color 240ms var(--e)}
+.btn.gold{background:linear-gradient(180deg,var(--line),var(--gold));color:var(--night)}
+.btn.ghost{background:rgba(255,250,242,.08);color:var(--on);border:1px solid rgba(255,250,242,.3)}
+.btn.sm{min-height:42px;padding:0 16px;font-size:16px}
+.btn:active{transform:scale(.97)}
+.chip{justify-self:start;display:inline-flex;gap:8px;font:500 16px/1 var(--sans);padding:9px 16px;border-radius:999px;background:rgba(8,8,8,.55);border:1px solid rgba(255,250,242,.22);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.hero{position:relative;min-height:min(100svh,960px);display:flex;align-items:flex-end;overflow:hidden}
+.hbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%;transform:scale(1.04);animation:kb 18s var(--e) forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,19,17,.35) 0,rgba(19,19,17,.1) 35%,rgba(19,19,17,.86) 82%,var(--night))}
+.hin{position:relative;padding-top:120px;padding-bottom:clamp(40px,8vh,90px);display:grid;gap:18px}
+.mark{font:600 16px/1 var(--sans);letter-spacing:.32em;color:var(--gold2)}.mark span{letter-spacing:.04em;color:var(--on2);font-weight:500;margin-left:10px}
+.lead{font-size:clamp(19px,1.6vw,22px);color:var(--on2);max-width:56ch}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.nav{position:sticky;top:0;z-index:90;background:rgba(17,15,14,.78);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);border-bottom:1px solid rgba(201,166,107,.22)}
+.is-int .nav{top:30px}
+.navin{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:10px;padding-bottom:10px}
+.navin::-webkit-scrollbar{display:none}
+.navin a{flex:none;text-decoration:none;font:500 16px/1 var(--sans);padding:10px 16px;border-radius:999px;color:var(--on2)}
+.navin a:hover{background:rgba(255,250,242,.08)}
+.navin .navgo{margin-left:auto;background:var(--gold);color:var(--night);font-weight:600}
+.sec{padding:clamp(56px,9vw,120px) 0 0}
+.sh{margin-bottom:26px}
+.intro .h2{max-width:22ch}
+.pills{list-style:none;display:grid;gap:16px;margin-top:28px}
+@media(min-width:820px){.pills{grid-template-columns:repeat(3,1fr)}}
+.pills li{padding:20px;border-radius:var(--r);background:var(--dark);border:1px solid rgba(201,166,107,.22)}
+.pills span{font-size:30px}.pills b{display:block;font:500 26px/1.1 var(--serif);margin:8px 0 6px;color:var(--gold2)}.pills p{color:var(--on2);font-size:17px}
+.legend{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.tag{display:inline-flex;align-items:center;gap:6px;font:600 16px/1.2 var(--sans);padding:6px 10px;border-radius:999px;border:1px solid;width:max-content;max-width:100%}
+.t-conf{color:#B8E0B0;border-color:rgba(184,224,176,.45);background:rgba(184,224,176,.08)}
+.t-int{color:var(--gold2);border-color:rgba(232,200,112,.45);background:rgba(232,200,112,.08)}
+.t-real{color:#A9D4F2;border-color:rgba(169,212,242,.45);background:rgba(169,212,242,.08)}
+.t-next{color:var(--on3);border-color:rgba(237,234,228,.3)}
+.grid2,.grid3,.grid4{display:grid;gap:18px}
+@media(min-width:760px){.grid2{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:repeat(3,1fr)}.grid4{grid-template-columns:repeat(4,1fr)}}
+figure{margin:0}
+figcaption{display:grid;gap:8px;padding:12px 2px 0;font-size:16px;color:var(--on2)}
+figcaption b{color:var(--on);font-weight:600;font-size:17px}
+.cap{color:var(--on3)}
+.gi img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);background:#222}
+.gi.tall img{aspect-ratio:3/4}
+.cmpbox{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/2;background:#222;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.cmpbox img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 420ms var(--e)}
+.cmpbox .cb{opacity:0}
+.cmp.show .cb{opacity:1}
+.cl{position:absolute;left:12px;top:12px;font:600 16px/1 var(--sans);padding:7px 10px;border-radius:999px;background:rgba(8,8,8,.62);transition:opacity 300ms}
+.cl-b{opacity:0}.cmp.show .cl-b{opacity:1}.cmp.show .cl-a{opacity:0}
+.tog{justify-self:start}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:8px}
+.tab{flex:none;display:grid;text-align:left;gap:3px;padding:12px 16px;border-radius:16px;border:1px solid rgba(255,250,242,.2);background:transparent;cursor:pointer;font:600 16px/1.1 var(--sans)}
+.tab small{font:400 16px/1 var(--sans);color:var(--on3)}
+.tab.on{background:var(--gold);color:var(--night);border-color:var(--gold)}.tab.on small{color:rgba(19,19,17,.82)}
+.pane{display:none}.pane.on{display:block}
+.gsub{margin:6px 0 16px}
+.strip{align-items:start;display:grid;grid-auto-flow:column;grid-auto-columns:min(82vw,460px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.sc{scroll-snap-align:start;background:var(--dark);border-radius:var(--r);overflow:hidden;border:1px solid rgba(201,166,107,.16);display:flex;flex-direction:column}
+.scp{position:relative;aspect-ratio:4/3;background:#2a2723}
+.scp img{width:100%;height:100%;object-fit:cover}
+.ph{height:100%;display:grid;place-items:center;text-align:center;padding:20px;color:var(--on3);font-size:16px;background:repeating-linear-gradient(135deg,#25221e 0 12px,#2a2723 12px 24px)}
+.scp .n{position:absolute;left:10px;top:10px;background:rgba(8,8,8,.7);border-radius:8px;padding:4px 8px;font-size:16px}
+.sct{padding:16px;display:grid;gap:8px;font-size:16px;color:var(--on2)}
+.sct b{color:var(--on);font-size:16px}
+.mvs{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.mv video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:var(--r);background:#111}
+.mv.wide video{aspect-ratio:16/9}
+.ul{list-style:none;display:grid;gap:12px}
+.ul li{display:flex;gap:16px;padding:16px;border-radius:var(--r);background:var(--dark);border:1px solid rgba(201,166,107,.16)}
+.li-e{font-size:24px;flex:none}.ul b{font-size:17px}.ul p{color:var(--on2);font-size:16px;margin-top:4px}
+.teambox .wrap{border:1px dashed rgba(246,227,191,.5);border-radius:22px;padding-top:24px;padding-bottom:24px;background:rgba(58,42,16,.25)}
+.team{font-size:16px;line-height:1.4;color:#f6e3bf;background:rgba(58,42,16,.55);border-radius:10px;padding:8px 10px}
+.qs{display:grid;gap:18px}
+@media(min-width:900px){.qs{grid-template-columns:1fr 1fr}}
+.q{padding:22px;border-radius:22px;background:var(--dark);border:1px solid rgba(201,166,107,.25);display:grid;gap:12px;align-content:start}
+.qn{color:var(--gold);font-size:16px}
+.q h3{font:500 28px/1.12 var(--serif)}
+.why{color:var(--on2);font-size:16px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:46px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,250,242,.3);background:rgba(255,250,242,.05);cursor:pointer;font-weight:600;font-size:16px}
+.opt.sel{background:var(--gold);color:var(--night);border-color:var(--gold)}
+textarea{width:100%;border-radius:16px;border:1px solid rgba(255,250,242,.22);background:#171614;padding:12px;font-size:16px;resize:vertical}
+.send{margin-top:26px;display:grid;justify-items:start;gap:10px}
+.steps{list-style:none;counter-reset:s;display:grid;gap:16px}
+@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{counter-increment:s;padding:20px;border-radius:var(--r);background:var(--dark);border:1px solid rgba(201,166,107,.18)}
+.steps li::before{content:counter(s);font:500 40px/1 var(--serif);color:var(--gold2);display:block;margin-bottom:8px}
+.steps p{color:var(--on2);font-size:16px;margin-top:4px}
+footer{padding:90px 0 calc(60px + env(safe-area-inset-bottom));text-align:center;display:grid;gap:10px;color:var(--on3);font-size:16px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--gold);color:var(--night);font-weight:600;padding:12px 18px;border-radius:999px;z-index:100;transition:all 400ms var(--e)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){.is-cli .hbg{animation:none;transform:none}}
+@media(max-width:760px){.hero{display:block;min-height:0}.hbg{position:relative;inset:auto;height:auto;aspect-ratio:4/3;object-position:center}.hshade{top:auto;height:40%;bottom:auto;top:calc(75vw - 30%);background:linear-gradient(180deg,transparent,var(--night))}.hin{padding-top:8px;padding-bottom:10px}}
+
+.cmp.tall .cmpbox{aspect-ratio:3/4}
+.scp{overflow:hidden}.scp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.scp .n{z-index:1}
+</style><style>html { -webkit-text-size-adjust: 100%; text-size-adjust: 100% }
+@media (max-width: 900px), (max-height: 500px) {
+  html, body { max-width: 100%; overflow-x: clip }
+  :where(img, video, canvas, iframe, svg, table, pre, embed, object) { max-width: 100% }
+  :where(img, video) { height: auto }
+  :where(pre, code) { white-space: pre-wrap; overflow-wrap: anywhere }
+  :where(p, li, td, th, dd, dt, h1, h2, h3, h4, label, a, span) { overflow-wrap: break-word }
+  :where(table) { display: block; overflow-x: auto }
+}
+@media (max-width: 600px), (max-height: 500px) {
+  :where(p, li, td, th, dd, label, small, figcaption, .small, .muted, .sub, .note, .hint, .meta) { font-size: max(13px, 1em) }
+  :where(input, select, textarea) { font-size: max(16px, 1em) } 
+  :where(button, [role=button], select, .btn, .chip, .pill) { min-height: 40px; touch-action: manipulation }
+  :where(button, [role=button], .btn) { min-width: 40px }
+  :where(input[type=checkbox], input[type=radio]) { min-width: 22px; min-height: 22px }
+  :where(nav a, .tabs a, .menu a, .links a) { display: inline-block; min-height: 36px; padding-block: 6px }
+}
+@media (max-width: 900px), (max-height: 500px) {
+  :where(dialog, [role=dialog], [aria-modal=true], .modal.on, .holo.on, .win.on, .sheet.open, .drawer.on, .popup, .overlay) {
+    max-width: 100vw !important; max-height: 100dvh !important; box-sizing: border-box; overscroll-behavior: contain }
+  :where(dialog, [role=dialog], [aria-modal=true], .sheet.open, .popup) { overflow-y: auto }
+  .fit-x { position: sticky; top: 6px; float: right; z-index: 5; width: 44px; height: 44px; margin: 6px 6px 0 0; border-radius: 22px;
+    border: 1px solid rgba(255, 255, 255, .25); background: rgba(10, 14, 28, .85); color: #fff; font: 600 20px/1 system-ui, sans-serif; cursor: pointer }
+}
+@media (max-width: 600px), (max-height: 500px) {
+  .fit-panel { max-width: calc(100vw - 44px) !important; max-height: 100dvh !important; overflow-y: auto !important; overscroll-behavior: contain;
+    box-shadow: 0 0 40px rgba(0, 0, 0, .6) }
+  .fit-scrim { position: fixed; inset: 0; background: rgba(0, 0, 0, .45); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px) }
+  body.fit-open #dk210, body:has(.modal.on, .holo.on, .win.on, .sheet.open, .drawer.on, [aria-modal=true]) #dk210 { opacity: 0 !important; pointer-events: none !important }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  :where(.modal.on, .holo.on, .win.on, .sheet.open, .drawer.on, dialog, [role=dialog]) { max-height: 100dvh !important; overflow-y: auto !important }
+}
+html body .fit-press.fit-press { transform: var(--fit-tf) !important; scale: .96; transition: none !important }
+@media (max-width: 600px), (max-height: 500px) {
+  #edge { width: 12px !important }
+  #ledge { width: 12px !important }
+}</style></head>
+<body class="is-cli">
+<div class="progress" aria-hidden="true"></div>
+<header class="hero">
+ <img class="hbg" src="img/08-R122-4b3bbb03e2.jpg" alt="Segara rooftop pool deck above the sea at golden hour">
+ <div class="hshade"></div>
+ <div class="wrap hin">
+  <p class="mark">AURIAN&nbsp;HAUS <span>for Axora · Segara Seseh</span></p>
+  <p class="chip">📍 Seseh, Bali</p>
+  <h1 class="h-xl">Segara, <em>the creative direction.</em></h1>
+  <p class="lead">One look, two women, real places. Before we make the moving films, here is everything they will be built from. Have a look, then answer a few quick questions.</p>
+  <div class="row"><a class="btn gold" href="#approve">✅ Go to the questions</a><a class="btn ghost" href="#look">👀 Look through it first</a></div>
+ </div>
+</header>
+<nav class="nav"><div class="wrap navin"><a href="#look">🎨 The look</a><a href="#place">📍 The real place</a><a href="#people">👩 The women</a><a href="#story">🎞️ Storyboards</a><a href="#motion">▶️ Moving tests</a><a href="#approve">✅ Approve</a><a href="#approve" class="navgo">Approve</a></div></nav>
+<section class="sec intro"><div class="wrap"><p class="ey">The direction</p><h2 class="h2">Warm sunrise light, <em>slow life in Seseh.</em></h2><p class="sub">Every film and clip shares one look: low warm sun, soft shadows and glass that glows. Your architect&#x27;s renders stay the truth for the building and rooms. Beau&#x27;s real drone footage stays the truth for the land, the beach, the rice fields and the sea.</p><ul class="pills"><li><span>🌅</span><b>One light</b><p>Warm sunrise and golden hour in every scene, so the 2 films and 5 clips feel like one family.</p></li><li><span>👩</span><b>Same two women</b><p>The two women you picked appear in their own film every time, same faces, outfits change by scene.</p></li><li><span>🎬</span><b>Calm, then quick</b><p>A still, breathing wide moment, then fast detail cuts: hands, feet, fabric, light moving.</p></li></ul>
+<p class="legend"><span class="tag t-conf">From your plans and renders</span> <span class="tag t-real">Real footage of the site</span> <span class="tag t-int">Our creative interpretation, to confirm</span> <span class="tag t-next">Made after your approval</span></p></div></section>
+<section class="sec" id="look"><div class="wrap"><div class="sh"><p class="ey">The look</p><h2 class="h2">Your renders, <em>in our light.</em></h2><p class="sub">Hold or tap any picture to see the original render. The rooms and building do not change, only the light and colour.</p></div><div class="grid2"><figure class="cmp" data-cmp><div class="cmpbox"><img class="ca" src="img/R001-d1e5450e3e.jpg" alt="Bedroom, curtains open to the sea" loading="lazy"><img class="cb" src="img/R001-7ebf7eeb21.jpg" alt="Your render" loading="lazy"><span class="cl cl-a">Film look</span><span class="cl cl-b">Your render</span></div><figcaption><b>Bedroom, curtains open to the sea</b><button type="button" class="btn ghost sm tog">👆 Hold or tap to compare</button><span class="tag t-conf">From your plans and renders</span></figcaption></figure><figure class="cmp" data-cmp><div class="cmpbox"><img class="ca" src="img/12-R099-6d2bc3f83d.jpg" alt="Living room" loading="lazy"><img class="cb" src="img/12-R099-44b2a74f8e.jpg" alt="Your render" loading="lazy"><span class="cl cl-a">Film look</span><span class="cl cl-b">Your render</span></div><figcaption><b>Living room</b><button type="button" class="btn ghost sm tog">👆 Hold or tap to compare</button><span class="tag t-conf">From your plans and renders</span></figcaption></figure><figure class="cmp" data-cmp><div class="cmpbox"><img class="ca" src="img/04-R129-5545b4ca8d.jpg" alt="Sauna and ice bath" loading="lazy"><img class="cb" src="img/04-R129-816e9fe286.jpg" alt="Your render" loading="lazy"><span class="cl cl-a">Film look</span><span class="cl cl-b">Your render</span></div><figcaption><b>Sauna and ice bath</b><button type="button" class="btn ghost sm tog">👆 Hold or tap to compare</button><span class="tag t-conf">From your plans and renders</span></figcaption></figure><figure class="cmp" data-cmp><div class="cmpbox"><img class="ca" src="img/08-R122-4b3bbb03e2.jpg" alt="Rooftop pool deck" loading="lazy"><img class="cb" src="img/08-R122-0162e8fee7.jpg" alt="Your render" loading="lazy"><span class="cl cl-a">Film look</span><span class="cl cl-b">Your render</span></div><figcaption><b>Rooftop pool deck</b><button type="button" class="btn ghost sm tog">👆 Hold or tap to compare</button><span class="tag t-conf">From your plans and renders</span></figcaption></figure><figure class="cmp" data-cmp><div class="cmpbox"><img class="ca" src="img/02-R104-da51b14385.jpg" alt="Reception" loading="lazy"><img class="cb" src="img/02-R104-697e02c3ba.jpg" alt="Your render" loading="lazy"><span class="cl cl-a">Film look</span><span class="cl cl-b">Your render</span></div><figcaption><b>Reception</b><button type="button" class="btn ghost sm tog">👆 Hold or tap to compare</button><span class="tag t-conf">From your plans and renders</span></figcaption></figure><figure class="cmp" data-cmp><div class="cmpbox"><img class="ca" src="img/14-R138-d5722a8465.jpg" alt="Massage room" loading="lazy"><img class="cb" src="img/14-R138-bb2e29f7cb.jpg" alt="Your render" loading="lazy"><span class="cl cl-a">Film look</span><span class="cl cl-b">Your render</span></div><figcaption><b>Massage room</b><button type="button" class="btn ghost sm tog">👆 Hold or tap to compare</button><span class="tag t-conf">From your plans and renders</span></figcaption></figure></div></div></section><section class="sec" id="place"><div class="wrap"><div class="sh"><p class="ey">The real place</p><h2 class="h2">The building, <em>on the real land.</em></h2><p class="sub">Hold or tap to swap between your render or the real site today, and how the film places Segara on that land.</p></div><div class="grid2"><figure class="cmp" data-cmp><div class="cmpbox"><img class="ca" src="img/c01-2c8b48ff4b.jpg" alt="Segara on the real land, next to your render" loading="lazy"><img class="cb" src="img/c01-r1-ca233828f4.jpg" alt="Your architect&#x27;s render" loading="lazy"><span class="cl cl-a">In the film</span><span class="cl cl-b">Your architect&#x27;s render</span></div><figcaption><b>Segara on the real land, next to your render</b><button type="button" class="btn ghost sm tog">👆 Hold or tap to compare</button><span class="tag t-int">Our creative interpretation, to confirm</span></figcaption></figure><figure class="cmp" data-cmp><div class="cmpbox"><img class="ca" src="img/c01-2c8b48ff4b.jpg" alt="The real site today, and with Segara built" loading="lazy"><img class="cb" src="img/c01-r1-f857f70fa2.jpg" alt="The real site today" loading="lazy"><span class="cl cl-a">In the film</span><span class="cl cl-b">The real site today</span></div><figcaption><b>The real site today, and with Segara built</b><button type="button" class="btn ghost sm tog">👆 Hold or tap to compare</button><span class="tag t-real">Real footage of the site</span></figcaption></figure></div></div></section><section class="sec" id="land"><div class="wrap"><div class="sh"><p class="ey">The land around it</p><h2 class="h2">Real places, <em>in our light.</em></h2><p class="sub">Beau&#x27;s real drone footage of the coast and the sea. Hold or tap to see the footage as it was shot; only the light changes.</p></div><div class="grid2"><figure class="cmp tall" data-cmp><div class="cmpbox"><img class="ca" src="img/c01-d10ab3a4d7.jpg" alt="Real coast, sunrise look" loading="lazy"><img class="cb" src="img/first_raw-8d99de71d7.jpg" alt="Real drone, as shot" loading="lazy"><span class="cl cl-a">Sunrise look</span><span class="cl cl-b">Real drone, as shot</span></div><figcaption><b>Real coast, sunrise look</b><button type="button" class="btn ghost sm tog">👆 Hold or tap to compare</button><span class="tag t-real">Real footage of the site</span></figcaption></figure><figure class="cmp" data-cmp><div class="cmpbox"><img class="ca" src="img/sunset-warmglass-2500252960.jpg" alt="Real sunset over the sea" loading="lazy"><img class="cb" src="img/sun-12-e807aba58f.jpg" alt="Real drone, as shot" loading="lazy"><span class="cl cl-a">Warm sunset look</span><span class="cl cl-b">Real drone, as shot</span></div><figcaption><b>Real sunset over the sea</b><button type="button" class="btn ghost sm tog">👆 Hold or tap to compare</button><span class="tag t-real">Real footage of the site</span></figcaption></figure></div></div></section><section class="sec" id="people"><div class="wrap"><div class="sh"><p class="ey">The people</p><h2 class="h2">The two women <em>you chose.</em></h2><p class="sub">Picked by you on 1 and 2 Dec. They stay the same in every scene of their film. Outfits change to suit each place: linen, swimwear, a robe after the sauna, golf wear.</p></div><div class="grid2"><figure class="gi"><img src="img/character1-D-9e7f3a2c27.jpg" alt="Film 1, Moving here" loading="lazy"><figcaption><b>Film 1, Moving here</b><span class="cap">Brunette, about 30, cream linen</span><span class="tag t-conf">Already chosen by you</span></figcaption></figure><figure class="gi"><img src="img/character2-D-77ac764146.jpg" alt="Film 2, Slow life" loading="lazy"><figcaption><b>Film 2, Slow life</b><span class="cap">Sun-streaked blonde, about 50, navy linen</span><span class="tag t-conf">Already chosen by you</span></figcaption></figure></div></div></section><section class="sec" id="story"><div class="wrap"><div class="sh"><p class="ey">Storyboards</p><h2 class="h2">Scene by scene, <em>before any video.</em></h2><p class="sub">Swipe through each film. Every scene is a few quick cuts, a wide, a close detail and a moment of movement.</p></div><div class="tabs" role="tablist"><button type="button" role="tab" class="tab on" data-tab="story-0">Film 1 · Moving here<small>about 18 s</small></button><button type="button" role="tab" class="tab" data-tab="story-1">Film 2 · Slow life<small>about 20 s</small></button><button type="button" role="tab" class="tab" data-tab="story-2">The 5 clips<small>6 to 10 s each</small></button></div><div class="pane on" id="story-0"><p class="sub gsub">She arrives, opens the curtains to the sea and settles in by sunset.</p><div class="strip"><article class="sc"><div class="scp"><img src="img/c01-1746882fff.jpg" alt="Bedroom, curtains blow open" loading="lazy"><span class="n num">01</span></div><div class="sct"><b>Bedroom, curtains blow open</b><p>Wide room, curtain lifting in the breeze, her hands pull it open to the sea.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/c02-3d37d25643.jpg" alt="Balcony, bare feet" loading="lazy"><span class="n num">02</span></div><div class="sct"><b>Balcony, bare feet</b><p>Bare feet on warm stone, hand along the rail, wide to the sea.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/c03-7e4eab77b8.jpg" alt="Balcony rail, sea and palms" loading="lazy"><span class="n num">03</span></div><div class="sct"><b>Balcony rail, sea and palms</b><p>Through the doors to her at the rail, hand on the rail, sea over her shoulder.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/c04-a2b50244f3.jpg" alt="Living room, light pours in" loading="lazy"><span class="n num">04</span></div><div class="sct"><b>Living room, light pours in</b><p>She walks in, straw bag lands on the sofa, sun sweeps the floor.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/c05-4da00119f9.jpg" alt="Reception, the keys" loading="lazy"><span class="n num">05</span></div><div class="sct"><b>Reception, the keys</b><p>Wide lobby, hand on the stone desk, the brass key lifted.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/c06-5b1e91c08d.jpg" alt="Rooftop terrace, sunset drink" loading="lazy"><span class="n num">06</span></div><div class="sct"><b>Rooftop terrace, sunset drink</b><p>Wide terrace, the glass close up, light turning gold, her smile.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/c07-1765fb04e5.jpg" alt="Pull away over the real land" loading="lazy"><span class="n num">07</span></div><div class="sct"><b>Pull away over the real land</b><p>Rooftop shrinking, the real coast, the land around Segara.</p><span class="tag t-int">Our creative interpretation, to confirm</span></div></article><article class="sc"><div class="scp"><img src="img/sunset-warmglass-2500252960.jpg" alt="End, sun on the sea" loading="lazy"><span class="n num">08</span></div><div class="sct"><b>End, sun on the sea</b><p>Real sunset, the sun sinking, end card.</p><span class="tag t-real">Real footage of the site</span></div></article></div></div><div class="pane" id="story-1"><p class="sub gsub">A slow day at Segara, from rice fields at sunrise to the sea at sunset.</p><div class="strip"><article class="sc"><div class="scp"><img src="img/rice-sunrise-a59d064555.jpg" alt="Open, real rice fields at sunrise" loading="lazy"><span class="n num">01</span></div><div class="sct"><b>Open, real rice fields at sunrise</b><p>Rise over the fields, water in the paddies, cloud shadows.</p><span class="tag t-real">Real footage of the site</span></div></article><article class="sc"><div class="scp"><img src="img/c10-5d360709da.jpg" alt="Penthouse, door slides, coffee" loading="lazy"><span class="n num">02</span></div><div class="sct"><b>Penthouse, door slides, coffee</b><p>Wide room, hand on the door, coffee steam, feet stepping out.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/c12-0b518a2caa.jpg" alt="The curved rail, a cup" loading="lazy"><span class="n num">03</span></div><div class="sct"><b>The curved rail, a cup</b><p>Cup set down, hand along the curved rail, sea soft behind.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/c13-0e4e66d7d9.jpg" alt="Massage room" loading="lazy"><span class="n num">04</span></div><div class="sct"><b>Massage room</b><p>Wide room, flower and candle, hand smoothing the towel, garden moving.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/c14-1d488b4875.jpg" alt="Marble table, laptop" loading="lazy"><span class="n num">05</span></div><div class="sct"><b>Marble table, laptop</b><p>Down the long table, hand on the marble edge, laptop closing.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/R113-a2f35c79c9.jpg" alt="Rooftop booth, sunset drink" loading="lazy"><span class="n num">06</span></div><div class="sct"><b>Rooftop booth, sunset drink</b><p>Green booth, the glass, sea turning gold, her smile.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/R033-c45872f106.jpg" alt="Penthouse, golden hour" loading="lazy"><span class="n num">07</span></div><div class="sct"><b>Penthouse, golden hour</b><p>Room in gold light, the table setting, her at the glass.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/sunset-warmglass-2500252960.jpg" alt="End, the sun drops into the sea" loading="lazy"><span class="n num">08</span></div><div class="sct"><b>End, the sun drops into the sea</b><p>Wide sky, sun dropping into the sea, end card.</p><span class="tag t-real">Real footage of the site</span></div></article></div></div><div class="pane" id="story-2"><p class="sub gsub">Five short clips, each with its own hook line.</p><div class="strip"><article class="sc"><div class="scp"><img src="img/05-R128-9f068f49e0.jpg" alt="Steam to ice" loading="lazy"><span class="n num">01</span></div><div class="sct"><b>Steam to ice</b><p>Hook: Sauna to ice bath in 3 seconds.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/16-R042-ba99957715.jpg" alt="Golf at home" loading="lazy"><span class="n num">02</span></div><div class="sct"><b>Golf at home</b><p>Hook: Your golf day, downstairs.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/08-R122-4b3bbb03e2.jpg" alt="The rooftop wakes up" loading="lazy"><span class="n num">03</span></div><div class="sct"><b>The rooftop wakes up</b><p>Hook: Watch the rooftop wake up. No people, light only.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/06-R130-2b2c43a02f.jpg" alt="Evening swim" loading="lazy"><span class="n num">04</span></div><div class="sct"><b>Evening swim</b><p>Hook: Your evening swim.</p><span class="tag t-conf">From your plans and renders</span></div></article><article class="sc"><div class="scp"><img src="img/R035-cceab8c1f1.jpg" alt="The view from bed" loading="lazy"><span class="n num">05</span></div><div class="sct"><b>The view from bed</b><p>Hook: This is the view from bed. No people.</p><span class="tag t-conf">From your plans and renders</span></div></article></div></div></div></section><section class="sec" id="motion"><div class="wrap"><div class="sh"><p class="ey">Moving tests</p><h2 class="h2">How it moves, <em>on the hardest shots.</em></h2><p class="sub">Short tests of the two hardest moments: the building rising on the real land, and the real rice fields in our sunrise light. Sound comes later.</p></div><div class="mvs"><figure class="mv"><video src="media/segara_built_development-95e3bb53eb.mp4" poster="media/segara_built_development-95e3bb53eb.jpg" muted loop playsinline preload="none" controls></video><figcaption><b>The land becomes Segara</b><span class="cap">5 second test, low resolution</span><span class="tag t-int">Our creative interpretation, to confirm</span></figcaption></figure><figure class="mv"><video src="media/c05-51dea19395.mp4" poster="media/c05-51dea19395.jpg" muted loop playsinline preload="none" controls></video><figcaption><b>Real rice fields, sunrise light</b><span class="cap">Real drone, light changed only</span><span class="tag t-real">Real footage of the site</span></figcaption></figure></div></div></section><section class="sec" id="approve"><div class="wrap"><div class="sh"><p class="ey">Your answers</p><h2 class="h2">Seven quick questions, <em>one tap each.</em></h2><p class="sub">Tap an answer, add a note if you like, then send them to us in one go.</p></div><div class="qs"><div class="q" data-qid="q1"><p class="qn num">Q1</p><h3>The look: warm sunrise light across everything?</h3><p class="why">This light goes on every film and clip.</p><div class="opts"><button type="button" class="opt pos" data-q="q1" data-v="Approve">Approve</button><button type="button" class="opt" data-q="q1" data-v="Change something">Change something</button></div><textarea data-c="q1" rows="2" placeholder="Anything to add or change? (optional)"></textarea></div><div class="q" data-qid="q2"><p class="qn num">Q2</p><h3>The building on the real land: shape and spot look right?</h3><p class="why">We place Segara on Beau&#x27;s real drone footage, using your architect&#x27;s render for the shape.</p><div class="opts"><button type="button" class="opt pos" data-q="q2" data-v="Approve">Approve</button><button type="button" class="opt" data-q="q2" data-v="Change something">Change something</button></div><textarea data-c="q2" rows="2" placeholder="Anything to add or change? (optional)"></textarea></div><div class="q" data-qid="q3"><p class="qn num">Q3</p><h3>The two women and their outfit direction?</h3><p class="why">Cream linen for Film 1, navy linen for Film 2, outfits changing by scene.</p><div class="opts"><button type="button" class="opt pos" data-q="q3" data-v="Approve">Approve</button><button type="button" class="opt" data-q="q3" data-v="Change something">Change something</button></div><textarea data-c="q3" rows="2" placeholder="Anything to add or change? (optional)"></textarea></div><div class="q" data-qid="q4"><p class="qn num">Q4</p><h3>Film 1, Moving here: scenes in this order?</h3><div class="opts"><button type="button" class="opt pos" data-q="q4" data-v="Approve">Approve</button><button type="button" class="opt" data-q="q4" data-v="Change something">Change something</button></div><textarea data-c="q4" rows="2" placeholder="Anything to add or change? (optional)"></textarea></div><div class="q" data-qid="q5"><p class="qn num">Q5</p><h3>Film 2, Slow life: scenes in this order?</h3><div class="opts"><button type="button" class="opt pos" data-q="q5" data-v="Approve">Approve</button><button type="button" class="opt" data-q="q5" data-v="Change something">Change something</button></div><textarea data-c="q5" rows="2" placeholder="Anything to add or change? (optional)"></textarea></div><div class="q" data-qid="q6"><p class="qn num">Q6</p><h3>The 5 clips and their hook lines?</h3><div class="opts"><button type="button" class="opt pos" data-q="q6" data-v="Approve">Approve</button><button type="button" class="opt" data-q="q6" data-v="Change something">Change something</button></div><textarea data-c="q6" rows="2" placeholder="Anything to add or change? (optional)"></textarea></div><div class="q" data-qid="q7"><p class="qn num">Q7</p><h3>The way it moves: calm wide moments, then quick detail cuts?</h3><p class="why">Based on the two moving tests above.</p><div class="opts"><button type="button" class="opt pos" data-q="q7" data-v="Approve">Approve</button><button type="button" class="opt" data-q="q7" data-v="Change something">Change something</button></div><textarea data-c="q7" rows="2" placeholder="Anything to add or change? (optional)"></textarea></div></div><div class="send"><button type="button" class="btn gold" id="sendBtn">📨 Send my answers</button><p class="sub small" id="sendNote">Your answers save as you go. This button copies them so you can paste them straight into our chat.</p></div></div></section>
+<section class="sec" id="after"><div class="wrap"><p class="ey">After you approve</p><h2 class="h2">Your yes <em>starts the films.</em></h2>
+<ol class="steps"><li><b>We make every scene move</b><p>In this exact look, with the same two women, built from your renders and Beau&#x27;s real footage.</p></li><li><b>First cut with music</b><p>Both films and all 5 clips, with original music, about 5 working days after your go-ahead.</p></li><li><b>Your round of changes</b><p>You tell us what to tweak, we fix it, then you get the finals in one folder.</p></li></ol></div></section>
+<footer><p class="mark">AURIAN&nbsp;HAUS</p><p>A private preview made for Axora and Segara Seseh.</p></footer>
+<script>window.CD={key:"cd-segara-client",title:"Segara, the creative direction"};</script>
+<script>(function(){
+"use strict";
+var D=document,$$=function(s,r){return Array.prototype.slice.call((r||D).querySelectorAll(s))};
+
+var bar=D.querySelector(".progress");
+function prog(){var h=D.documentElement;var p=h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight);bar&&bar.style.setProperty("--p",p.toFixed(4))}
+addEventListener("scroll",prog,{passive:true});prog();
+
+$$("[data-cmp]").forEach(function(f){
+  var box=f.querySelector(".cmpbox"),btn=f.querySelector(".tog"),held=false,t0=0;
+  function on(){f.classList.add("show")} function off(){f.classList.remove("show")}
+  box.addEventListener("pointerdown",function(){t0=Date.now();held=true;on()});
+  box.addEventListener("pointerup",function(){held=false;if(Date.now()-t0>350)off()});
+  box.addEventListener("pointerleave",function(){if(held){held=false;off()}});
+  btn.addEventListener("click",function(){f.classList.toggle("show")});
+});
+
+$$(".tabs").forEach(function(tl){
+  $$(".tab",tl).forEach(function(b){b.addEventListener("click",function(){
+    $$(".tab",tl).forEach(function(x){x.classList.toggle("on",x===b)});
+    var sec=tl.parentNode;$$(".pane",sec).forEach(function(p){p.classList.toggle("on",p.id===b.getAttribute("data-tab"))});
+  })});
+});
+
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.preload="auto";var p=v.play();p&&p.catch&&p.catch(function(){})}else v.pause()})},{threshold:.5});
+  $$("video").forEach(function(v){io.observe(v)});
+}
+
+var KEY=window.CD.key,LS=window.localStorage,A={};
+try{A=JSON.parse(LS.getItem(KEY)||"{}")||{}}catch(e){A={}}
+function save(){try{LS.setItem(KEY,JSON.stringify(A))}catch(e){}}
+function paint(){
+  $$(".opt").forEach(function(b){var q=b.getAttribute("data-q");b.classList.toggle("sel",!!A[q]&&A[q].a===b.getAttribute("data-v"))});
+  $$("textarea[data-c]").forEach(function(t){var q=t.getAttribute("data-c");if(A[q]&&A[q].c&&D.activeElement!==t)t.value=A[q].c});
+}
+$$(".opt").forEach(function(b){b.addEventListener("click",function(){
+  var q=b.getAttribute("data-q");A[q]=A[q]||{};A[q].a=b.getAttribute("data-v");A[q].at=new Date().toISOString();save();paint();
+})});
+$$("textarea[data-c]").forEach(function(t){var tm;t.addEventListener("input",function(){
+  var q=t.getAttribute("data-c");clearTimeout(tm);tm=setTimeout(function(){A[q]=A[q]||{};A[q].c=t.value;A[q].at=new Date().toISOString();save()},500);
+})});
+paint();setTimeout(paint,1500);
+function toast(m){var t=D.createElement("div");t.className="toast";t.textContent=m;D.body.appendChild(t);requestAnimationFrame(function(){t.classList.add("on")});setTimeout(function(){t.classList.remove("on");setTimeout(function(){t.remove()},500)},2600)}
+var send=D.getElementById("sendBtn");
+if(send)send.addEventListener("click",function(){
+  var lines=[window.CD.title+": my answers"];
+  $$(".q").forEach(function(q){var id=q.getAttribute("data-qid"),h=q.querySelector("h3").textContent,a=A[id]||{};
+    lines.push("");lines.push(id.toUpperCase()+". "+h);lines.push("→ "+(a.a||"(no answer yet)"));if(a.c)lines.push("   "+a.c)});
+  var txt=lines.join("\n");
+  function copied(){toast("Copied ✅ paste it into our chat")}
+  if(navigator.share&&matchMedia("(max-width:760px)").matches){navigator.share({text:txt}).catch(function(){})}
+  else if(navigator.clipboard){navigator.clipboard.writeText(txt).then(copied,function(){prompt("Copy your answers:",txt)})}
+  else prompt("Copy your answers:",txt);
+});
+})();
+</script>
+</body></html>

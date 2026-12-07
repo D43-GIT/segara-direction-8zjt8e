@@ -50,6 +50,38 @@ textarea{width:100%;min-height:84px;padding:12px 14px;border-radius:14px;border:
 footer{padding:48px 0 calc(64px + env(safe-area-inset-bottom));text-align:center;color:var(--k-muted);font-size:16px}
 footer img{height:28px;width:auto;margin:0 auto 10px;display:block}
 @media (prefers-reduced-motion:reduce){.cmp .b{transition:none}}
+
+/* spacing pass, 7 Dec */
+.k-hero{gap:28px;padding:28px 0 8px}
+.k-hero .k-h1{margin:6px 0 14px}
+.k-hero .k-row{margin-top:24px}
+@media(min-width:900px){.k-hero{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;padding:40px 0 8px}.k-hero .k-h1{font-size:60px;white-space:nowrap}}
+.heropic{margin:0;position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--k-shadow)}
+.heropic img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.heropic figcaption{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:rgba(255,250,242,.92);color:#1A1A1A;font-size:16px;font-weight:600}
+.k-sec{padding:72px 0 0}
+.eyebrow{margin:0 0 8px}
+.k-sec h2{margin:0 0 8px}
+.sub{margin:0}
+.hint{margin:6px 0 0}
+.land,.two{margin-top:24px}
+.land .tall video{max-height:none;aspect-ratio:9/16}
+.land .cmp img{aspect-ratio:3/2}
+@media(min-width:900px){.land{grid-template-columns:minmax(0,1.5fr) minmax(0,.5625fr);align-items:start}}
+@media(max-width:899px){.land .tall{width:100%;max-width:340px;justify-self:center}}
+.film-line{margin:18px 0 0}
+.strip{padding:18px 2px 14px}
+@media(min-width:900px){
+.strip.scenes{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;padding:18px 0 0}
+.strip.scenes.five{grid-template-columns:repeat(6,minmax(0,1fr))}
+.strip.scenes.five>*{grid-column:span 2}
+.strip.scenes.five>*:nth-child(4){grid-column:2/span 2}
+.hint.swipe{display:none}
+}
+.scenes .cmp .lab{left:8px;bottom:8px;padding:3px 10px}
+.scenes .card img{object-position:center 62%}
+.cmp:focus-visible{outline:3px solid var(--k-accent);outline-offset:-3px}
+footer{padding-top:72px}
 </style>
 </head>
 <body>
@@ -68,41 +100,24 @@ footer img{height:28px;width:auto;margin:0 auto 10px;display:block}
     <p class="k-lead k-rise" style="transition-delay:240ms">Everything your 2 films &amp; 5 clips are made from. Have a look, then answer 3 quick questions.</p>
     <div class="k-row k-rise" style="transition-delay:360ms">
       <a class="k-btn k-btn-main" href="#answers">Answer 3 questions</a>
-      <a class="k-btn k-btn-ghost" href="#look">Have a look first</a>
+      <a class="k-btn k-btn-ghost" href="#land">Have a look first</a>
     </div>
   </div>
-  <div class="k-phones" aria-label="Three pictures from the films">
-    <div class="k-phone"><img src="img/hero-1.jpg" alt="Rice fields at sunrise"></div>
-    <div class="k-phone"><img src="img/hero-2.jpg" alt="Segara on the land, from above"></div>
-    <div class="k-phone"><img src="img/hero-3.jpg" alt="Sun on the sea"></div>
-  </div>
-</section>
-
-<section class="k-sec" id="look">
-  <p class="eyebrow">1 · The look</p>
-  <h2 class="k-h2">Your renders, <em>in our light.</em></h2>
-  <p class="sub">Warm sunrise light on every scene. The rooms stay true to your architect&#x27;s design.</p>
-  <p class="hint">Tap a picture to see your original render.</p>
-  <div class="strip grid4">
-    <figure class="card"><div class="cmp" data-cmp><img src="img/look-bed-after.jpg" alt="Bedroom in our light" loading="lazy"><img class="b" src="img/look-bed-before.jpg" alt="Bedroom, your render" loading="lazy"><span class="lab"><span class="n">Our light</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Bedroom</b></figcaption></figure>
-    <figure class="card"><div class="cmp" data-cmp><img src="img/look-living-after.jpg" alt="Living room in our light" loading="lazy"><img class="b" src="img/look-living-before.jpg" alt="Living room, your render" loading="lazy"><span class="lab"><span class="n">Our light</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Living room</b></figcaption></figure>
-    <figure class="card"><div class="cmp" data-cmp><img src="img/look-pool-after.jpg" alt="Rooftop pool in our light" loading="lazy"><img class="b" src="img/look-pool-before.jpg" alt="Rooftop pool, your render" loading="lazy"><span class="lab"><span class="n">Our light</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Rooftop pool</b></figcaption></figure>
-    <figure class="card"><div class="cmp" data-cmp><img src="img/look-reception-after.jpg" alt="Reception in our light" loading="lazy"><img class="b" src="img/look-reception-before.jpg" alt="Reception, your render" loading="lazy"><span class="lab"><span class="n">Our light</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Reception</b></figcaption></figure>
-  </div>
+  <figure class="heropic"><img src="img/coast-start.jpg" alt="The Seseh coast from above at sunrise" fetchpriority="high"><figcaption>The Seseh coast</figcaption></figure>
 </section>
 
 <section class="k-sec" id="land">
-  <p class="eyebrow">2 · On the real land</p>
+  <p class="eyebrow">1 · On the real land</p>
   <h2 class="k-h2">Segara, <em>on the real site.</em></h2>
   <p class="sub">We place the building on the real coast, using your render for the shape.</p>
   <div class="land">
-    <figure class="card"><div class="cmp" data-cmp><img src="img/land-after.jpg" alt="Segara on the real land" loading="lazy"><img class="b" src="img/land-before.jpg" alt="Your architect's render" loading="lazy"><span class="lab"><span class="n">On the land</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Tap to see your render</b></figcaption></figure>
+    <figure class="card"><div class="cmp" data-cmp><img src="img/land-after.jpg" alt="Segara on the real land" loading="lazy"><img class="b" src="img/land-render.jpg" alt="Your architect's render" loading="lazy"><span class="lab"><span class="n">On the land</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Segara on the land</b><span>Tap the picture to see your render</span></figcaption></figure>
     <figure class="card tall"><video src="media/land-to-segara.mp4" poster="media/land-to-segara.jpg" muted loop playsinline preload="metadata" aria-label="The bare land turns into Segara"></video><figcaption class="t"><b>The land becomes Segara</b><span>An early 5 second moving test</span></figcaption></figure>
   </div>
 </section>
 
 <section class="k-sec" id="women">
-  <p class="eyebrow">3 · The two women</p>
+  <p class="eyebrow">2 · The two women</p>
   <h2 class="k-h2">The two women <em>you picked.</em></h2>
   <p class="sub">The same two women all the way through. Outfits change to suit each place.</p>
   <div class="two">
@@ -112,9 +127,10 @@ footer img{height:28px;width:auto;margin:0 auto 10px;display:block}
 </section>
 
 <section class="k-sec" id="films">
-  <p class="eyebrow">4 · The films</p>
+  <p class="eyebrow">3 · The films</p>
   <h2 class="k-h2">Scene by scene, <em>before any video.</em></h2>
-  <p class="hint">Swipe through each one.</p>
+  <p class="sub">Warm sunrise light on every scene. Tap a picture to see your original render.</p>
+  <p class="hint swipe">Swipe sideways to see them all.</p>
   <div class="k-seg" role="radiogroup" aria-label="Pick a film" style="margin-top:14px">
     <label><input type="radio" name="film" value="f1" checked>Film 1</label>
     <label><input type="radio" name="film" value="f2">Film 2</label>
@@ -123,46 +139,46 @@ footer img{height:28px;width:auto;margin:0 auto 10px;display:block}
 
   <div class="pane on" id="f1">
     <p class="film-line"><b>Moving here</b> · about 18 s. She arrives, opens the curtains to the sea and settles in by sunset.</p>
-    <div class="strip">
-      <figure class="card"><img src="img/f1-1.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">1</span>Bedroom, curtains open to the sea</figcaption></figure>
-      <figure class="card"><img src="img/f1-2.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">2</span>Bare feet on the balcony</figcaption></figure>
-      <figure class="card"><img src="img/f1-3.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">3</span>At the rail, sea &amp; palms</figcaption></figure>
-      <figure class="card"><img src="img/f1-4.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">4</span>Living room, light pours in</figcaption></figure>
-      <figure class="card"><img src="img/f1-5.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">5</span>Reception, the keys</figcaption></figure>
-      <figure class="card"><img src="img/f1-6.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">6</span>Rooftop, a sunset drink</figcaption></figure>
-      <figure class="card"><img src="img/f1-7.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">7</span>Pull away over the land</figcaption></figure>
+    <div class="strip scenes">
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/f1-1.jpg" alt="" loading="lazy"><img class="b" src="img/r-R124.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><span class="num">1</span>Bedroom, curtains open to the sea</figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/f1-2.jpg" alt="" loading="lazy"><img class="b" src="img/r-R041.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><span class="num">2</span>Bare feet on the balcony</figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/f1-3.jpg" alt="" loading="lazy"><img class="b" src="img/r-R035.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><span class="num">3</span>Bedroom, looking out to the sea</figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/f1-4.jpg" alt="" loading="lazy"><img class="b" src="img/r-R038.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><span class="num">4</span>Living room, light pours in</figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/f1-5.jpg" alt="" loading="lazy"><img class="b" src="img/r-R104.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><span class="num">5</span>Reception, the keys</figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/f1-6.jpg" alt="" loading="lazy"><img class="b" src="img/r-R117.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><span class="num">6</span>Rooftop, a sunset drink</figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/f1-7.jpg" alt="" loading="lazy"><img class="b" src="img/r-R090.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><span class="num">7</span>Pull away over the land</figcaption></figure>
       <figure class="card"><img src="img/f1-8.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">8</span>The sun on the sea</figcaption></figure>
     </div>
   </div>
 
   <div class="pane" id="f2">
-    <p class="film-line"><b>Slow life</b> · about 20 s. A slow day at Segara, from rice fields at sunrise to the sea at sunset.</p>
-    <div class="strip">
+    <p class="film-line"><b>Slow life</b> · about 20 s. A slow day at Segara, from rice fields at sunrise to the coast at sunset.</p>
+    <div class="strip scenes">
       <figure class="card"><img src="img/f2-1.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">1</span>Rice fields at sunrise</figcaption></figure>
-      <figure class="card"><img src="img/f2-2.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">2</span>Penthouse, door &amp; coffee</figcaption></figure>
-      <figure class="card"><img src="img/f2-3.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">3</span>The curved rail, a cup</figcaption></figure>
-      <figure class="card"><img src="img/f2-4.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">4</span>Massage room</figcaption></figure>
-      <figure class="card"><img src="img/f2-5.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">5</span>Marble table, laptop</figcaption></figure>
-      <figure class="card"><img src="img/f2-6.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">6</span>Rooftop booth, sunset drink</figcaption></figure>
-      <figure class="card"><img src="img/f2-7.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">7</span>Penthouse at golden hour</figcaption></figure>
-      <figure class="card"><img src="img/f2-8.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">8</span>The sun drops into the sea</figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/f2-2.jpg" alt="" loading="lazy"><img class="b" src="img/r-R099.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><span class="num">2</span>Penthouse, door &amp; coffee</figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/f2-3.jpg" alt="" loading="lazy"><img class="b" src="img/r-R103.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><span class="num">3</span>The curved rail, a cup</figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/f2-4.jpg" alt="" loading="lazy"><img class="b" src="img/r-R138.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><span class="num">4</span>Massage room</figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/f2-5.jpg" alt="" loading="lazy"><img class="b" src="img/r-R077.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><span class="num">5</span>Marble table, laptop</figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/f2-6.jpg" alt="" loading="lazy"><img class="b" src="img/r-R113.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><span class="num">6</span>Rooftop booth, sunset drink</figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/f2-7.jpg" alt="" loading="lazy"><img class="b" src="img/r-R033.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><span class="num">7</span>Penthouse at golden hour</figcaption></figure>
+      <figure class="card"><img src="img/coast-end.jpg" alt="" loading="lazy"><figcaption class="t"><span class="num">8</span>The coast as the sun goes down</figcaption></figure>
     </div>
   </div>
 
   <div class="pane" id="clips">
     <p class="film-line"><b>5 short clips</b> · 6 to 10 s each, each with its own hook line.</p>
-    <div class="strip">
-      <figure class="card"><img src="img/c-1.jpg" alt="" loading="lazy"><figcaption class="t"><b>Steam to ice</b><span>"Sauna to ice bath in 3 seconds"</span></figcaption></figure>
-      <figure class="card"><img src="img/c-2.jpg" alt="" loading="lazy"><figcaption class="t"><b>Golf at home</b><span>"Your golf day, downstairs"</span></figcaption></figure>
-      <figure class="card"><img src="img/c-3.jpg" alt="" loading="lazy"><figcaption class="t"><b>The rooftop wakes up</b><span>"Watch the rooftop wake up"</span></figcaption></figure>
-      <figure class="card"><img src="img/c-4.jpg" alt="" loading="lazy"><figcaption class="t"><b>Evening swim</b><span>"Your evening swim"</span></figcaption></figure>
-      <figure class="card"><img src="img/c-5.jpg" alt="" loading="lazy"><figcaption class="t"><b>The view from bed</b><span>"This is the view from bed"</span></figcaption></figure>
+    <div class="strip scenes five">
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/c-1.jpg" alt="" loading="lazy"><img class="b" src="img/r-R128.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><b>Steam to ice</b><span>"Sauna to ice bath in 3 seconds"</span></figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/c-2.jpg" alt="" loading="lazy"><img class="b" src="img/r-R042.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><b>Golf at home</b><span>"Your golf day, downstairs"</span></figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/c-3.jpg" alt="" loading="lazy"><img class="b" src="img/r-R122.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><b>The rooftop wakes up</b><span>"Watch the rooftop wake up"</span></figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/c-4.jpg" alt="" loading="lazy"><img class="b" src="img/r-R130.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><b>Evening swim</b><span>"Your evening swim"</span></figcaption></figure>
+      <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/c-5-bedside.jpg" alt="" loading="lazy"><img class="b" src="img/r-R095.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="o">Your render</span><span class="n">Tap</span></span></div><figcaption class="t"><b>The view from bed</b><span>"This is the view from bed"</span></figcaption></figure>
     </div>
   </div>
 </section>
 
 <section class="k-sec" id="answers">
-  <p class="eyebrow">5 · Your answers</p>
+  <p class="eyebrow">4 · Your answers</p>
   <h2 class="k-h2">3 quick <em>questions.</em></h2>
   <p class="sub">One tap each. Then send them to us in one go.</p>
 
@@ -208,7 +224,7 @@ footer img{height:28px;width:auto;margin:0 auto 10px;display:block}
 (function(){
 "use strict";
 var D=document,$$=function(s,r){return Array.prototype.slice.call((r||D).querySelectorAll(s))};
-$$("[data-cmp]").forEach(function(c){c.addEventListener("click",function(){c.classList.toggle("show")})});
+$$("[data-cmp]").forEach(function(c){c.addEventListener("click",function(){c.classList.toggle("show")});c.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();c.classList.toggle("show")}})});
 $$('input[name="film"]').forEach(function(r){r.addEventListener("change",function(){
   $$(".pane").forEach(function(p){p.classList.toggle("on",p.id===r.value)});
 })});

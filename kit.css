@@ -1,8 +1,9 @@
 
 
 
-@font-face{font-family:"K Inter Tight";src:url("fonts/inter-tight.woff2") format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:"K Cormorant";src:url("fonts/cormorant.woff2") format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Inter Tight";src:url("fonts/ah-inter-tight.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("fonts/ah-cormorant-garamond.woff2") format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";font-style:italic;src:url("fonts/ah-cormorant-garamond-italic.woff2") format("woff2");font-weight:300 700;font-display:swap}
 
 
 
@@ -23,7 +24,7 @@
   --k-gut-r:max(16px,env(safe-area-inset-right));
   --k-max:1160px;
   --k-body-size:19px;
-  --k-sans:"K Inter Tight","Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --k-sans:"Inter Tight","Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   --k-num:"K Geist Mono",ui-monospace,"SF Mono",Menlo,monospace;
   --k-emoji:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;
   --k-noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
@@ -77,11 +78,11 @@
   --k-sheen:rgba(255,255,255,.55);--k-glow:rgba(233,211,174,.70);--k-glow2:rgba(201,166,107,.22);
   --k-shadow:0 26px 50px -30px rgba(60,40,10,.45);
   --k-mark-fill:none;
-  --k-head:"K Cormorant","Cormorant Garamond",Georgia,serif;--k-head-w:500;--k-head-track:-.01em;
+  --k-head:"Cormorant Garamond","Cormorant Garamond",Georgia,serif;--k-head-w:500;--k-head-track:-.01em;
   --k-title:var(--k-sans);--k-title-w:600;
   --k-body:var(--k-sans);
   --k-big:var(--k-sans);
-  --k-mark:"K Cormorant",Georgia,serif;
+  --k-mark:"Cormorant Garamond",Georgia,serif;
   --k-ok:#2F7A4F;--k-warn:#8A5A00;--k-bad:#A6352B;
   --k-tp-bg:#0E0D0B;
   color-scheme:light;
